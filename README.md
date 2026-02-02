@@ -1,0 +1,2 @@
+# AI-Based-Parental-Control-Systems-on-Consumer-Routers-Using-Machine-Learning-
+With rising household internet use, ensuring child safety online is crucial. This project presents an AI-based parental control system for consumer routers using a Random Forest classifier. It classifies network traffic in real time to filter content through preprocessing, feature engineering, and intelligent router-level integration.
